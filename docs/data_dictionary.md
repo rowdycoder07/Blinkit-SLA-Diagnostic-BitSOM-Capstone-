@@ -2,7 +2,7 @@
  
 Defect counts come from `outputs/part_a_results.txt` (counted after dropping duplicates, before any replacement), except the duplicate count, which is taken on the raw file.
  
-| table | column | meaning | unit or allowed values | owning team | data-quality risk |
+| Table | Column | Meaning | Unit or allowed values | Owning team | Data-quality risk |
 |---|---|---|---|---|---|
 | orders_raw | order_id | Order number | Positive integer; should be unique | Order Platform Engineering | Planted defect: 60 exact duplicate rows (`duplicate_rows` = 60), so the same order_id appears twice; removed by keeping the first copy (9060 → 9000 rows). |
 | orders_raw | store_id | Dark store that served the order | Integer 1–12 | Dark-Store Operations | Each cluster has only two stores, so a problem at one store can look like a cluster-wide pattern. |
